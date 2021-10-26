@@ -1,4 +1,3 @@
-### Active Mesh
 Specify the active mesh to activate the tools that
 require it to work.
 Pick Select the Body/Fixture mesh and pick the button.
