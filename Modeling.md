@@ -19,7 +19,7 @@ Generate curves/lines/mesh from selected vertices/objects depending on dropdown 
 
 # Modifiers
 * **[Toggle All]** Toggles all visible modifiers in the stack. Those hidden, remain hidden.
-* **[Toggle by Type]** In order to toggle individual modifiers by type, you can use hotkeys. Find, activate
+* **[Toggle by Type]** This tool does not have a button on the AT panel. In order to toggle individual modifiers by type, you can use hotkeys. Find, activate
 and assign keymaps in _Blender Preferences >Keymap > 3D View_ by inserting the
 command name `view3d.toggle_modifies`_by_type in the search bar. Default hotkeys
 (1-9) are active for the most frequently used _Mirror, Bevel, Subsurface, Solidify,_
@@ -29,6 +29,18 @@ with existing keymaps. Others stay inactive and unassigned by default.
 * **[Copy and Apply]** Duplicate and apply active visible modifier(s). If ‘Active only’ option
 is not selected in the left-bottom menu, it takes all modifiers of the same type as
 active.
+* **[Apply with Shape Keys]** Apply active (Mirror/Array/Shrinkwrap/Bevel/Triangulate) modifiers on the mesh with
+shape keys. Note that applying Mirror modifier involves applying all Shrinkwraps automatically. Note that other modifiers of different types in the stack will likely cause loss of Shape Keys or errors.
+* **[Lerp Bevel Width]** Add Bevel Width Driver to fix Bevel thickness on Shape Keys.
+
+# Triangulation
+* **[Rotate Edges Beauty]** Non-destructive Triangulate modifier edge rotation. Requires face selection.
+Beauty method tries to rotate edges in the same direction as possible. Perfect
+for flat areas such as bonnets or windshields. On complex geometry and messy
+areas it is recommended to be used together with Fixed method.
+* **[Rotate Edges Fixed]** Non-destructive Triangulate modifier Fixed method edge rotation. Fixed
+method simply flips edges direction. Good for individual face tweaks. Used for
+fixing mirrored body triangulation when the Mirror modifier already applied.
 
 
 
