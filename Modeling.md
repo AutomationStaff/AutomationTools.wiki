@@ -6,3 +6,13 @@ button. The following tools assign different material properties.
 * **[Flat]** Flat reflector.
 * **[Stripes]** Vertical stripes on the reflector’s edge.
 * **[Bulb]** Transparent bulb.
+
+# Normals
+Fix normals
+* **[Split]** Unlock normals.
+* **[Reset]** Fix broken normals
+
+# Curves
+Generate curves/lines/mesh from selected vertices/objects depending on dropdown selection(Bezier/Line).
+ * **[Vertices/Objects > Curve]**
+ * **[Edges > Curve]**
