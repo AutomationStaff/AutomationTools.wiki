@@ -18,7 +18,7 @@ Generate curves/lines/mesh from selected vertices/objects depending on dropdown 
  * **[Edges > Curve]**
 
 # Modifiers
-* **[Toggle All]** Toggles all visible modifiers in the stack. Those hidden, remain hidden.
+* **[Toggle All]** Toggle all visible modifiers in the stack. Those hidden, remain hidden.
 * **[Toggle by Type]** This tool does not have a button on the AT panel. In order to toggle individual modifiers by type, you can use hotkeys. Find, activate
 and assign keymaps in _Blender Preferences >Keymap > 3D View_ by inserting the
 command name `view3d.toggle_modifies`_by_type in the search bar. Default hotkeys
@@ -65,7 +65,7 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 * **[Car Paint/Basic]** Toggle between Car Paint and Basic Viewport Shading. Used for checking reflections and finding
 bugs. The tool requires specified Active Mesh.
 
- 
+
 
 
 
