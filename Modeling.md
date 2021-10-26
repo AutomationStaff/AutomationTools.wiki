@@ -34,11 +34,11 @@ shape keys. Note that applying Mirror modifier involves applying all Shrinkwraps
 * **[Lerp Bevel Width]** Add Bevel Width Driver to fix Bevel thickness on Shape Keys.
 
 # Triangulation
-* **[Rotate Edges Beauty]** Non-destructive Triangulate modifier edge rotation. Requires face selection.
+* **[Rotate Edges Beauty]** Beauty non-destructive Triangulate modifier edge rotation. Requires face selection.
 Beauty method tries to rotate edges in the same direction as possible. Perfect
 for flat areas such as bonnets or windshields. On complex geometry and messy
 areas it is recommended to be used together with Fixed method.
-* **[Rotate Edges Fixed]** Non-destructive Triangulate modifier Fixed method edge rotation. Fixed
+* **[Rotate Edges Fixed]** Fixed non-destructive Triangulate modifier method edge rotation. Fixed
 method simply flips edges direction. Good for individual face tweaks. Used for
 fixing mirrored body triangulation when the Mirror modifier already applied.
 
