@@ -42,6 +42,16 @@ areas it is recommended to be used together with Fixed method.
 method simply flips edges direction. Good for individual face tweaks. Used for
 fixing mirrored body triangulation when the Mirror modifier already applied.
 
+# Materials
+## Generate
+* **[Body Mats]** Generate body materials on the mesh (_Paint, Bonnet , Bumper_Front ,Bumper_Rear , Chrome , Paint_Two_Tone , Plastic , Reflective_Mirror, Soft_Top, Trim, Window_Pillar, Window_Trim, Windows, Wing_Mirror_Trim, BonnetCam, CabinBounds , CargoBounds , DriverCam , FrontBounds , LipPlacement, LowerBounds_)
+* **[Fixture Mats]** Generate fixture materials on the mesh (_Reflector , Glass , Panel , Bolt_)
+## Cleanup
+* **[Mesh Unused]** Removes unused materials from the mesh.
+* **[Mesh All]** Removes all material slots from the mesh.
+* **[Scene Unused]** Removes unused materials from the scene.
+* **[Scene All ]** Removes all materials from the scene.
+
 
 
 
