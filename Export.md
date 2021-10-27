@@ -7,10 +7,10 @@ applied modifiers.
 During non-destructive export all changes are made to a copy of the body, which is
 exported to fbx and mirrored triangulation is fixed automatically. The source meshes in the
 collection remain unchanged.
-If Debug option is selected, in result, instead of export, the mesh with applied modifiers will appear in the collection.
+If Debug option is selected, in result, instead of export, a new mesh with applied modifiers will appear in the collection.
 
 * **[Rim]** Single and Batch non-destructive Rim Export. For Single export, select a collection that contains rim mesh(es). For Batch export, select a parent collection that has rim collections inside. Rim can consist of multiple meshes, which can have _Mirror, Array, Bevel, Triangulation_ modifiers in the stack. To control bevel width on shape keys, add Lerp Bevel Width driver from `AT -> Modifiers`.
-If Debug option is selected, in result, instead of export, the mesh with applied modifiers will appear in the collection.
+If Debug option is selected, in result, instead of export, a new mesh with applied modifiers will appear in the collection.
 
 * **[Hierarchy]** Batch Export of objects with hierarchy such as LODs or meshes/unconverted
 curves/empties(as Unreal socket objects) located inside empties. Select empties and press
