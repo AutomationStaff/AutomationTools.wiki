@@ -1,7 +1,7 @@
 # UVs
 ## Lights
-Fixture Lights UVs are used for automatic UV mapping of fixture light parts. Select faces and click the
-button. The following tools assign different material properties.
+Fixture Lights UVs are used for automatic UV mapping of fixture light parts. The following tools assign different material properties. Select faces and click a
+button.
 * **[Facets]** Faceted reflector.
 * **[Flat]** Flat reflector.
 * **[Stripes]** Vertical stripes on the reflector’s edge.
@@ -14,8 +14,8 @@ Fix normals
 
 # Curves
 Generate curves/lines/mesh from selected vertices/objects depending on dropdown selection(Bezier/Line).
- * **[Vertices/Objects > Curve]**
- * **[Edges > Curve]**
+ * **[Vertices/Objects > Curve]** Generate a curve/line/mesh from selected vertices/objects.
+ * **[Edges > Curve]** Generate a curve/line/mesh from selected mesh edge(s).
 
 # Modifiers
 * **[Toggle All]** Toggle all visible modifiers in the stack. Those hidden, remain hidden.
@@ -45,7 +45,7 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 # Materials
 ## Generate
 * **[Body Mats]** Generate body materials on the mesh (_Paint, Bonnet , Bumper_Front ,Bumper_Rear , Chrome , Paint_Two_Tone , Plastic , Reflective_Mirror, Soft_Top, Trim, Window_Pillar, Window_Trim, Windows, Wing_Mirror_Trim, BonnetCam, CabinBounds , CargoBounds , DriverCam , FrontBounds , LipPlacement, LowerBounds_)
-* **[Fixture Mats]** Generate fixture materials on the mesh (_Reflector , Glass , Panel , Bolt_)
+* **[Fixture Mats]** Generate fixture materials on the mesh (_Reflector , Glass , Panel , Bolt_).
 ## Cleanup
 * **[Mesh Unused]** Remove unused materials from the mesh.
 * **[Mesh All]** Remove all material slots from the mesh.
@@ -57,9 +57,9 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 * **[Fix Material Names]** Fix material names by removing .00# endings on selected objects.
 
 # Hierarchy
-* **[Body]** Add a body Collection 
-* **[Rim]** Add a Rim Collection
-* **[Fixture]** Add a Fixture Collection
+* **[Body]** Add a body Collection. 
+* **[Rim]** Add a Rim Collection.
+* **[Fixture]** Add a Fixture Collection.
 
 # Shading
 * **[Car Paint/Basic]** Toggle between Car Paint and Basic Viewport Shading. Used for checking reflections and finding
