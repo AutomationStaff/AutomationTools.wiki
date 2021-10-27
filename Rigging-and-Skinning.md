@@ -25,7 +25,7 @@ Normalize = 'True', Falloff = 'Constant', Falloff Shape = 'PROJECTED',
 Lock Relative = 'True', Restrict = 'True'_]
 
 # Vertex Groups
-* **[Unlock]** Unlock the active vertex group and lock others except Root. It protects 
+* **[Unlock]** Unlock the active vertex group and lock others except for Root. It protects 
 inactive vertex groups' weights from modification during weight painting.
 * **[Sync with Bones]**  Forced generation of vertex groups for existing bones. By default the
 bones are created with vertex group pairs.
