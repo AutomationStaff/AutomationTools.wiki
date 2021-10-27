@@ -52,7 +52,6 @@ also be used for tweaking weights to avoid body morphs overlapping.
 # Options
 * **[Select]** Always select all vertex group vertices in Weight Paint Mode. On
 by default.
-* **[Lock]** Always lock vertex groups that are not Root or active vertex
-group. On by default.
+* **[Lock]** Always lock vertex groups that are not Root or active. On by default.
 * **[Auto Sync VG ]** Always generate a vertex group when a new bone is added. On by
 default.
