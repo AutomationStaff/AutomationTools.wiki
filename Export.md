@@ -26,4 +26,4 @@ ckecked.
 Check Unreal Engine Import Settings to make sure that the meshes are combined when
 they are being imported in Unreal or each mesh will be imported as a separate asset.
 
-* **[Fixtures]** Single and Batch non-destructive Fixture export. Selection for export works almost the same was as Rim export collection selection, but the hierarchy include one more parent collection. Armature should be placed in a Skinned Mesh collection. Fbx files are named as collections.
+* **[Fixtures]** Single and Batch non-destructive Fixture export. Selection for export works almost the same way as the Rim export collection selection, but the hierarchy include one more parent collection. Armature should be placed in a Skinned Mesh collection. Fbx files are named as collections.
