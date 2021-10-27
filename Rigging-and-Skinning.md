@@ -3,8 +3,8 @@ Bones contain tools for generating bones and easy bone navigation in Edit, Pose 
 modes.
 * **[Add]** Generate Body bones from the list. For fixtures select ‘New Bone’
 and rename.
-* **[Scale]** Scale the existing bones. New bones are generated with the
-selected scale. Set the value (0.0 to 1.0) and press Apply. The scale
+* **[Scale]** Scale the existing bones. New bones will be generated with the
+specified scale. Set the value and press Apply. The scale
 is relative to a car body size.
 * **[Symmetrize]** Mirror selected bones along -X axis (Standard Blender Symmetrize).
 * **[Select]** Existing bones pop-up list for quick selection.
