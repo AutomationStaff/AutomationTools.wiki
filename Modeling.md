@@ -10,7 +10,7 @@ button. The following tools assign different material properties.
 # Normals
 Fix normals
 * **[Split]** Unlock normals.
-* **[Reset]** Fix broken normals
+* **[Reset]** Fix broken normals.
 
 # Curves
 Generate curves/lines/mesh from selected vertices/objects depending on dropdown selection(Bezier/Line).
