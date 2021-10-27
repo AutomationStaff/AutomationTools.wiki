@@ -43,7 +43,7 @@ selection pinned in the Bone menu.
 * **[Increase/Decrease]** Increase or decrease weight of each vertex in the active vertex group.
 Replaces the manual procedure of switching the current mode to Weight
 Paint mode, selecting and scaling brush then painting in x-ray mode. It can
-also be used for tweaking weights to avoid body morphs overlaping.
+also be used for tweaking weights to avoid body morphs overlapping.
 * **[Sel]** Fills only selected vertices.
 * **[Act]** Fills all vertices in the active vertex group.
 * **[All]** Fills all vertex groups of the skinned mesh.
