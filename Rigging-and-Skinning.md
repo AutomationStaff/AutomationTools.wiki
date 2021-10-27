@@ -49,7 +49,7 @@ also be used for tweaking weights to avoid body morphs overlapping.
 * **[All]** Fills all vertex groups of the skinned mesh.
 * **[Clamp]** Sets to 0.0 all weight values that less than 0.004 in all vertex groups. 
 
-# Options:
+# Options
 * **[Select]** Always select all vertex group vertices in Weight Paint Mode. On
 by default.
 * **[Lock]** Always lock vertex groups that are not Root or active vertex
