@@ -54,5 +54,5 @@ also be used for tweaking weights to avoid body morphs overlapping.
 by default.
 * **[Lock]** Always lock vertex groups that are not Root or active vertex
 group. On by default.
-* **[Auto Sync VG ]**Always generate a vertex group when a new bone is added. On by
+* **[Auto Sync VG ]** Always generate a vertex group when a new bone is added. On by
 default.
