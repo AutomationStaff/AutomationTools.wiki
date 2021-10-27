@@ -12,9 +12,9 @@ Edit/Pose/Weight - mode pins. The bone is selected in one of these
 modes. Weight Mode is the most commonly used.
 
 # Brush
+## Add/Sub
 Automatic Draw Brush selection in two brush blend types in Weight Paint mode. The brush uses
 scene Weight value.
-## Add/Sub
 * **[Add]** ADD brush blend type.
 * **[Sub]** SUB brush blend type.
 * **[Add/Sub]** Toggle between Add and Sub.
