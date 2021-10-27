@@ -22,7 +22,7 @@ meshes and fixes inverted normals on mirrored geometry. In order to be imported
 correctly in Unreal, Sockets should be named strictly: `SOCKET_AnySocketName` and be a
 child of a mesh that will contain it in Unreal.
 Each top parent empty gets a special fbx_type property for export if LODs option is
-ckecked.
+selected.
 Check Unreal Engine Import Settings to make sure that the meshes are combined when
 they are being imported in Unreal or each mesh will be imported as a separate asset.
 
