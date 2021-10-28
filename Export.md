@@ -27,3 +27,5 @@ Check Unreal Engine Import Settings to make sure that the meshes are combined wh
 they are being imported in Unreal or each mesh will be imported as a separate asset.
 
 * **[Fixtures]** Single and Batch non-destructive Fixture export. Selection for export works almost the same way as the Rim export collection selection, but the hierarchy include one more parent collection. Armature should be placed in a Skinned Mesh collection. Fbx files are named as collections.
+
+* **[Batch Export]** Standard batch export with support of adding binded Armature to the skinned mesh file. Each fbx file inherits the name of its mesh. Select only meshes and press Export button. This export tool does not have any non-destructive features and is the best option for fast export if the modifiers (except for Armature) on your meshes have already been applied.
