@@ -1,6 +1,8 @@
-Automation Tools Documentation
-Version 1.0.5
+> `Automation Tools Documentation`
 
-Automation Staff discord names that have contributed to this repository:
-> s_j
-> HardRooster
+> `Version 1.0.5`
+
+### Automation Staff that have contributed to this repository (by discord tags):
+> `s_j`
+
+> `HardRooster`
