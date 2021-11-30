@@ -17,11 +17,13 @@ Creates and sets up a new rim model with the appropriate folder structure inside
 * Center Cap Thickness: You can keep the center cap as well and modify it as needed.
 * Lug Nuts (checkbox): toggles the creation of a set of lug nut meshes, contained inside a single object.
 * Lug Nuts: set the number of lug nuts
-* Lugnut Rotation: Rotates the lug nuts individually
-* Lugnut Spin Offset: Offsets by rotation the lug nuts to better align with your project as needed.
-* Lugnut Span: Offsets by distance from center the lug nuts.
+* Lug Nut Rotation: Rotates the lug nuts individually
+* Lug Nut Spin Offset: Offsets by rotation the lug nuts to better align with your project as needed.
+* Lug Nut Span: Offsets by distance from center the lug nuts.
+* Update Viewport Colors: Will set the material colors in the viewport view, defaults to off in case you have your own custom colors, so don't click it on unless you want to over-write your custom colors.  If the rims are entirely one color, click it on to apply colors.  Once the materials are made and assigned, this button will cease to do anything.
+* Add to new Collection: This allows you to add a rim to a new collection, or tick off to add it to the selected collection
 
-## Add Mesh to Rim Project (button):
-In development:  Meant to add another rim mesh to your existing project folder should you need to make a complex rim with different array counts.
+## Help (button):
+In development:  Meant to open up a web browser to this page.
 
 *Not currently coded
