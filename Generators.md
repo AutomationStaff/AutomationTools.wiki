@@ -24,6 +24,7 @@ Creates and sets up a new rim model with the appropriate folder structure inside
 * Add to new Collection: This allows you to add a rim to a new collection, or tick off to add it to the selected collection
 
 ## Help (button):
-In development:  Meant to open up a web browser to this page.
+Opens up a web browser to this page.
 
-*Not currently coded
+(Button currently still labeled 'Add Mesh to Rim Project', will be updating that soon.
+
