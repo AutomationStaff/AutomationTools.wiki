@@ -22,6 +22,7 @@ Creates and sets up a new rim model with the appropriate folder structure inside
 * Lug Nut Span: Offsets by distance from center the lug nuts.
 * Update Viewport Colors: Will set the material colors in the viewport view, defaults to off in case you have your own custom colors, so don't click it on unless you want to over-write your custom colors.  If the rims are entirely one color, click it on to apply colors.  Once the materials are made and assigned, this button will cease to do anything.
 * Add to new Collection: This allows you to add a rim to a new collection, or tick off to add it to the selected collection
+* Add Custom Template?: Will generate a rim morph template with matching subdivisions to the rim.
 
 ## Help (button):
 Opens up a web browser to this page.
