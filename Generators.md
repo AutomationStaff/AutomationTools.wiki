@@ -24,6 +24,9 @@ Creates and sets up a new rim model with the appropriate folder structure inside
 * Add to new Collection: This allows you to add a rim to a new collection, or tick off to add it to the selected collection
 * Add Custom Template?: Will generate a rim morph template with matching subdivisions to the rim.
 
+## Lerp Bevel Width  (button):
+In Development: Currently not really working: The purpose of this button is to add drivers to the rim to allow for bevel width adjustments based on the rim's shape key scale.  If you had only a fixed bevel size, as the rim scaled up, the bevel would remain the same size, appearing tighter and tighter as the rim scaled larger.  The Lerp Bevel Width button is intended to give you control over how much the bevel size scales up as the rim scales up.
+
 ## Help (button):
 Opens up a web browser to this page.
 
