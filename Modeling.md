@@ -54,7 +54,7 @@ with existing keymaps. Others stay inactive and unassigned by default.
 is not selected in the left-bottom menu, it takes all modifiers of the same type as
 active.
 * **[Apply with Shape Keys]** Apply active (Mirror/Array/Shrinkwrap/Bevel/Triangulate) modifiers on the mesh with
-shape keys. Note that applying Mirror modifier involves applying all Shrinkwraps automatically. Note that other modifiers of different types in the stack will likely cause loss of Shape Keys or errors.
+shape keys. Note that applying Mirror modifier involves applying all Shrinkwrap modifiers automatically. Note that other modifiers of different types in the stack will likely cause loss of Shape Keys or errors.
 
 # Triangulation
 * **[Rotate Edges Beauty]** Beauty non-destructive Triangulate modifier edge rotation. Requires face selection.
@@ -65,6 +65,21 @@ areas it is recommended to be used together with Fixed method.
 method simply flips edges direction. Good for individual face tweaks. Used for
 fixing mirrored body triangulation when the Mirror modifier already applied.
 
+# Vertex Color
+Works in 3 modes depending on selection or how it is going to be used.
+> Default(Vertex) (If Polygon or Replace are not active):
+
+* Press one of the buttons that represent colors to get selected vertices painted.
+
+> Polygon
+
+* Similar to Default but in `Face Selection Masking Mode` and requires face selection. Painting is limited by the selected face's edges.
+
+> Replace
+
+* Used to replace existing vertex colors on the mesh. From the drop-down menu select the target color to be replaced and then press one of the (source) color buttons from the top. It might take some time to get it done on high-poly meshes.
+
+
 # Materials
 ## Generate
 * **[Body Mats]** Generate body materials on the mesh (_Paint, Bonnet , Bumper_Front ,Bumper_Rear , Chrome , Paint_Two_Tone , Plastic , Reflective_Mirror, Soft_Top, Trim, Window_Pillar, Window_Trim, Windows, Wing_Mirror_Trim, BonnetCam, CabinBounds , CargoBounds , DriverCam , FrontBounds , LipPlacement, LowerBounds_)
@@ -73,7 +88,12 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 * **[Mesh Unused]** Remove unused materials from the mesh.
 * **[Mesh All]** Remove all material slots from the mesh.
 * **[Scene Unused]** Remove unused materials from the scene.
-* **[Scene All ]** Remove all materials from the scene.
+* **[Scene All]** Remove all materials from the scene.
+## Edit
+Used for quick Add and Replace materials
+* **[Source]** Manually type the name of material that should replace the target material. Alternatively, use Get button to get it from the context object's active material. Use Add button to generate it in a new slot of the selected object(s).
+* **[Target]** Specify the material that should be replaced on selected objects.
+* **[Apply]** Do material replacement.
 
 # Naming
 * **[Fix Object Names]**  Fix names by removing .00# endings on selected objects.
@@ -83,6 +103,8 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 * **[Body]** Add a body Collection. 
 * **[Rim]** Add a Rim Collection.
 * **[Fixture]** Add a Fixture Collection.
+* **[Group]** Add an empty and parent the selected objects to it. The empty scales to a very small size.
+* **[Collection]** Add a new collection and put selected objects inside.
 
 # Shading
 * **[Car Paint/Basic]** Toggle between Car Paint and Basic Viewport Shading. Used for checking reflections and finding
