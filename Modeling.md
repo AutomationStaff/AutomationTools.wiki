@@ -109,6 +109,13 @@ Used for quick Add and Replace materials
 * **[Car Paint/Basic]** Toggle between Car Paint and Basic Viewport Shading. Used for checking reflections and finding
 bugs. The tool requires specified Active Mesh.
 
+# Sockets
+Used for generating empties to export them as Unreal Engine sockets
+* **[Add in Selection Center]** Add an empty in the mesh selection center.
+* **[Add in Pivot]** Add an empty in the object's center position.
+
+
+
 
 
 
