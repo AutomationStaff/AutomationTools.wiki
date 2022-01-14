@@ -79,7 +79,6 @@ Works in 3 modes depending on selection or how it is going to be used.
 
 * Used to replace existing vertex colors on the mesh. From the drop-down menu select the target color to be replaced and then press one of the (source) color buttons from the top. It might take some time to get it done on high-poly meshes.
 
-
 # Materials
 ## Generate
 * **[Body Mats]** Generate body materials on the mesh (_Paint, Bonnet , Bumper_Front ,Bumper_Rear , Chrome , Paint_Two_Tone , Plastic , Reflective_Mirror, Soft_Top, Trim, Window_Pillar, Window_Trim, Windows, Wing_Mirror_Trim, BonnetCam, CabinBounds , CargoBounds , DriverCam , FrontBounds , LipPlacement, LowerBounds_)
