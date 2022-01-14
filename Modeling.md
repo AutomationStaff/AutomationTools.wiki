@@ -6,6 +6,10 @@ button.
 * **[Flat]** Flat reflector.
 * **[Stripes]** Vertical stripes on the reflector’s edge.
 * **[Bulb]** Transparent bulb.
+## UV Tools
+UV Seams
+* **[Hard Edges to UV Seams]** Adds UV seams based on the mesh's marked hard edges. If there is no verts/edges/faces selection, it adds UV seams on top of the all hard edges. Any selection limits that to the hard edges the script finds in the selection.
+* **[Cylinder]** An experimental tool for marking UV seams on the non-triangulated cylindrical shapes. It should add top/bottom cap seams and a seam between them for correct future unwrapping into maximum 3 UV islands.
 
 # Normals
 Fix normals
