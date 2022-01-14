@@ -73,7 +73,7 @@ Works in 3 modes depending on selection or how it is going to be used.
 
 > Polygon
 
-* Similar to Default but in `Face Selection Masking Mode` and requires face selection. Painting is limited by the selected face edges.
+* Similar to Default but in `Face Selection Masking Mode` and requires face selection. Painted area is limited by the selected face edges and therefore, there are no smooth color gradients.
 
 > Replace
 
