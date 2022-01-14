@@ -69,11 +69,11 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 Works in 3 modes depending on selection or how it is going to be used.
 > **Vertex**
 
-* Default mode if Polygon or Replace modes are not active. Press one of the buttons that represent colors to get selected vertices painted. Use mostly for adding smooth color gradients.
+* Default mode if Polygon or Replace modes are not active. Press one of the buttons that represent colors to get selected vertices painted. Used for adding smooth color gradients.
 
 > **Polygon**
 
-* Similar to Default but in `Face Selection Masking Mode` and requires face selection. Painted area is limited by the selected face edges and therefore, there are no smooth color gradients.
+* Similar to Default but in `Face Selection Masking Mode` and requires face selection. Painted area is limited by the selected face edges, which is used in most cases for vertex painting engine assets.
 
 > **Replace**
 
