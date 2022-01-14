@@ -8,7 +8,7 @@ button.
 * **[Bulb]** Transparent bulb.
 
 ## UV Tools
-A set of tools for fast Automation assets UV unwrapping. Use in 2 or 3 steps:
+A set of tools for fast Automation assets UV unwrapping. In most cases UV Editor is not required and work can be done solely in 3D viewport. Use in 2 or 3 steps:
 
 1. Add and make sure UV seams look right
 2. Unwrap
