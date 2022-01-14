@@ -67,9 +67,9 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 
 # Vertex Color
 Works in 3 modes depending on selection or how it is going to be used.
-> **Vertex(if Polygon or Replace modes are not active)**:
+> **Vertex**
 
-* Press one of the buttons that represent colors to get selected vertices painted.
+* Default mode if Polygon or Replace modes are not active. Press one of the buttons that represent colors to get selected vertices painted. Use mostly for adding smooth color gradients.
 
 > **Polygon**
 
