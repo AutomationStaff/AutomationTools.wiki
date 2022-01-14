@@ -44,7 +44,7 @@ Generate curves/lines/mesh from selected vertices/objects depending on dropdown 
 # Modifiers
 * **[Toggle All]** Toggle all visible modifiers in the stack. Those hidden, remain hidden.
 * **[Toggle by Type]** This tool does not have a button on the AT panel. In order to toggle individual modifiers by type, you can use hotkeys. Find, activate
-and assign keymaps in _Blender Preferences >Keymap > 3D View_ by inserting the
+and assign keymaps in _Blender Preferences > Keymap > 3D View_ by inserting the
 command name `view3d.toggle_modifies`_by_type in the search bar. Default hotkeys
 (1-9) are active for the most frequently used _Mirror, Bevel, Subsurface, Solidify,_
 _Shrinkwrap, Curve, Boolean, Triangulate, Lattice_ modifiers if they do not overlap
@@ -67,15 +67,15 @@ fixing mirrored body triangulation when the Mirror modifier already applied.
 
 # Vertex Color
 Works in 3 modes depending on selection or how it is going to be used.
-> Default(Vertex) (If Polygon or Replace are not active):
+> **Vertex(if Polygon or Replace modes are not active)**:
 
 * Press one of the buttons that represent colors to get selected vertices painted.
 
-> Polygon
+> **Polygon**
 
 * Similar to Default but in `Face Selection Masking Mode` and requires face selection. Painted area is limited by the selected face edges and therefore, there are no smooth color gradients.
 
-> Replace
+> **Replace**
 
 * Used to replace existing vertex colors on the mesh. From the drop-down menu select the target color to be replaced and then press one of the (source) color buttons from the top. It might take some time to get it done on high-poly meshes.
 
