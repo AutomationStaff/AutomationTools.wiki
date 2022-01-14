@@ -14,21 +14,20 @@ Use in 2 or 3 steps:
 2. Press Unwrap
 3. Add UV checker if it is needed
 
-UV Seams
+> **UV Seams**
 * **[Hard Edges to UV Seams]** Adds UV seams based on the mesh's marked hard edges. If there is no verts/edges/faces selection, it adds UV seams on top of the all hard edges. Any selection limits that to the hard edges the script finds in the selection.
 * **[Cylinder]** An experimental tool for marking UV seams on the non-triangulated cylindrical shapes. It should add top/bottom cap seams and a seam between them for correct future unwrapping into maximum 3 UV islands.
-Unwrap
+> **Unwrap**
 * **[Unwrap]** Unwrap selection using already marked UV seams and then scale the UVs according to Texel Density value.
 * **[Texel Density]** UV size value for scaling UVs. Default Automation UV scale is 50, which is 1x1 scene unit = UV box size in Blender.
 * **[Get]** Replace current UV size value by the measured UV size value of selection.
 * **[Set]** Scale the UVs of selection according to current UV size value.
-UV Checker
-
+> **UV Checker**
 * **[Add]** Add a checker texture for UVs debugging.
 * **[Show]** Show the checker texture in Solid mode only.
 * **[Hide]** Hide the checker texture in Solid mode only.
 * **[Scale]** Scale the checker texture on the active material (Material Preview mode only)
-Transform
+> **Transform**
 * **[Rotate]** 90 deg UVs rotation of selection in 3D viewport. It requires minimum 1 selected face to rotate the correspondent UV island. Face selection is expected by default. Used when the UVs direction should be consistent, for example for assets with anisotropic materials. 
 * **[Mirror]** X or Y UV island mirror. It works similar to Rotate tool.
 
