@@ -8,7 +8,11 @@ button.
 * **[Bulb]** Transparent bulb.
 
 ## UV Tools
-A set of tools for fast Automation assets UV unwrapping.
+A set of tools for fast Automation assets UV unwrapping. 
+Use in 2 or 3 steps:
+1. Add and make sure UV seams look right
+2. Press Unwrap
+3. Add UV checker if it is needed
 
 UV Seams
 * **[Hard Edges to UV Seams]** Adds UV seams based on the mesh's marked hard edges. If there is no verts/edges/faces selection, it adds UV seams on top of the all hard edges. Any selection limits that to the hard edges the script finds in the selection.
@@ -20,6 +24,13 @@ Unwrap
 * **[Set]** Scale the UVs of selection according to current UV size value.
 UV Checker
 
+* **[Add]** Add a checker texture for UVs debugging.
+* **[Show]** Show the checker texture in Solid mode only.
+* **[Hide]** Hide the checker texture in Solid mode only.
+* **[Scale]** Scale the checker texture on the active material (Material Preview mode only)
+Transform
+* **[Rotate]** 90 deg UVs rotation of selection in 3D viewport. It requires minimum 1 selected face to rotate the correspondent UV island. Face selection is expected by default. Used when the UVs direction should be consistent, for example for assets with anisotropic materials. 
+* **[Mirror]** X or Y UV island mirror. It works similar to Rotate tool.
 
 # Normals
 Fix normals
