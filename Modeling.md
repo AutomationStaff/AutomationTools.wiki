@@ -11,7 +11,7 @@ button.
 A set of tools for fast Automation assets UV unwrapping. 
 Use in 2 or 3 steps:
 1. Add and make sure UV seams look right
-2. Press Unwrap
+2. Unwrap
 3. Add UV checker if it is needed
 
 > **UV Seams**
@@ -32,7 +32,7 @@ Use in 2 or 3 steps:
 * **[Mirror]** X or Y UV island mirror. It works similar to Rotate tool.
 
 # Normals
-Fix normals
+> **Fix normals**
 * **[Split]** Unlock normals.
 * **[Reset]** Fix broken normals.
 
@@ -55,7 +55,6 @@ is not selected in the left-bottom menu, it takes all modifiers of the same type
 active.
 * **[Apply with Shape Keys]** Apply active (Mirror/Array/Shrinkwrap/Bevel/Triangulate) modifiers on the mesh with
 shape keys. Note that applying Mirror modifier involves applying all Shrinkwraps automatically. Note that other modifiers of different types in the stack will likely cause loss of Shape Keys or errors.
-* **[Lerp Bevel Width]** Add Bevel Width Driver to fix Bevel thickness on Shape Keys.
 
 # Triangulation
 * **[Rotate Edges Beauty]** Beauty non-destructive Triangulate modifier edge rotation. Requires face selection.
