@@ -1,4 +1,4 @@
-_Note! Before proceeding with this section, ensure you've reviewed the Active Mesh section of the wiki for requirements to make the following steps work_
+**_Note! Before proceeding with this section, ensure you've reviewed the Active Mesh section of the wiki for requirements to make the following steps work_**
 
 # Bones
 Bones contain tools for generating bones and easy bone navigation in Edit, Pose and Weight Paint
